@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 12</title>
+</head>
+<body>
+  <script>
+    function power(b, n) {
+      let result = 1;
+      for (let i = 1; i <= n; i++) {
+        result *= b;
+      }
+      return result;
+    }
+    let b = parseInt(prompt("Nhập số b:"));
+    let n = parseInt(prompt("Nhập số n:"));
+
+    if (isNaN(b) || isNaN(n) || b < 0 || n < 0) {
+      document.write("Nhập 2 số dương hợp lệ ");
+    } else {
+      let result = power(b, n);
+      document.write(b + "<sup>" + n + "</sup> = " + result);
+    }
+  </script>
+</body>
+</html>

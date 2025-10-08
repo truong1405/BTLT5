@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 19</title>
+</head>
+<body>
+  <script>
+    let principal = parseFloat(prompt("Nhập số tiền gốc (ngàn đồng):"));
+    let rate = parseFloat(prompt("Nhập lãi suất hàng năm (%):"));
+    let years = parseInt(prompt("Nhập số năm gửi:"));
+
+    if (isNaN(principal) || isNaN(rate) || isNaN(years) || principal <= 0 || rate < 0 || years <= 0) {
+      document.write("Vui lòng nhập dữ liệu hợp lệ!");
+    } else {
+      let interestRate = rate / 100;
+
+      let total = principal * Math.pow((1 + interestRate), years);
+
+      let interest = total - principal;
+      
+      document.write("Tiền gốc ban đầu: " + principal.toLocaleString() + " Ngàn đồng<br>");
+      document.write("Lãi suất hàng năm: " + rate + "%<br>");
+      document.write("Số năm gửi: " + years + " năm<br>");
+      document.write("Tiền lãi sau " + years + " năm: " + interest.toLocaleString() + " VNĐ<br>");
+      document.write("<b>Tổng số tiền nhận được: " + total.toLocaleString() + " VNĐ</b>");
+    }
+  </script>
+</body>
+</html>

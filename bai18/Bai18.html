@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 18</title>
+</head>
+<body>
+  <script>
+    function factorial(n) {
+      let result = 1;
+      for (let i = 1; i <= n; i++) {
+        result *= Math.floor(i);
+      }
+      return result;
+    }
+
+    let n = parseInt(prompt("Nhập số nguyên dương n:"));
+
+    if (isNaN(n) || n < 0) {
+      document.write("Nhập số 1 số dương hợp lệ");
+    } else {
+      let result = factorial(n);
+      document.write("Số n = " + n + "<br>");
+      document.write("Giai thừa của " + n + " là: " + result);
+    }
+  </script>
+</body>
+</html>

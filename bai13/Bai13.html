@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 13</title>
+</head>
+<body>
+  <script>
+    function isPrime(num) {
+      if (num < 2) return false;
+      for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) return false;
+      }
+      return true;
+    }
+
+    function listPrimes(n) {
+      let primes = [];
+      for (let i = 2; i < n; i++) {
+        if (isPrime(i)) primes.push(i);
+      }
+      return primes;
+    }
+
+    let n = parseInt(prompt("Nhập n:"));
+
+    if (isNaN(n) || n <= 1) {
+      document.write("Nhập số dương lớn hơn 1!");
+    } else {
+      let result = listPrimes(n);
+      document.write("Các số nguyên tố nhỏ hơn " + n + " là: <br>" + result.join(", "));
+    }
+  </script>
+</body>
+</html>

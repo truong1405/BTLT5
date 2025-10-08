@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 11</title>
+</head>
+<body>
+  <script>
+    function reverseNumber(num) {
+      let reversed = Math.abs(num).toString().split('').reverse().join('');
+      return num < 0 ? -parseInt(reversed) : parseInt(reversed);
+    }
+
+    let so = prompt("Nhập một dẫy số cần đảo ngược:");
+    so=parseInt(so);
+    let result = reverseNumber(so);
+      document.write("Dãy số đã nhập: " + so + "<br>");
+      document.write("Dãy số khi đã đảo ngược: " + result);
+  </script>
+</body>
+</html>
+    

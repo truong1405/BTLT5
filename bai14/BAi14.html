@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 14</title>
+</head>
+<body>
+  <script>
+    let name = prompt("Nhập họ và tên sinh viên:");
+    let id = prompt("Nhập mã số sinh viên:");
+    let gender = prompt("Nhập giới tính:");
+
+    let Student = {
+      Name: name,
+      NumberID: id,
+      Gender: gender
+    };
+
+    document.write("<b>Thông tin sinh viên:</b><br>");
+    document.write("Họ và tên: " + Student.Name + "<br>");
+    document.write("Mã số sinh viên: " + Student.NumberID + "<br>");
+    document.write("Giới tính: " + Student.Gender);
+  </script>
+</body>
+</html>

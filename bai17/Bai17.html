@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 16</title>
+</head>
+<body>
+  <script>
+    function binaryToDecimal(binaryStr) {
+      let decimal = 0;
+      let length = binaryStr.length;
+
+      for (let i = 0; i < length; i++) {
+        let bit = parseInt(binaryStr[length - 1 - i]);
+        if (bit === 1) {
+          decimal += Math.pow(2, i);
+        }
+      }
+      return decimal;
+    }
+
+    let binaryInput = prompt("Nhập số nhị phân :");
+
+    if (!/^[01]+$/.test(binaryInput)) {
+      document.write("Nhập số nhị phân hợp lệ (chỉ gồm 0 và 1).");
+    } else {
+      let result = binaryToDecimal(binaryInput);
+      document.write("Số nhị phân: " + binaryInput + "<br>");
+      document.write("Số thập phân: " + result);
+    }
+  </script>
+</body>
+</html>

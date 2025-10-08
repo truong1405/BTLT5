@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Câu 16</title>
+</head>
+<body>
+  <p id="ketqua"></p>
+  <script>
+    let HinhTru = {
+      radius: 10, 
+      height: 15 
+    };
+
+    // a)
+    let theTich = Math.PI * Math.pow(HinhTru.radius, 2) * HinhTru.height;
+
+    // b)
+    HinhTru.height = 30;
+
+    let dienTichTP = 2 * Math.PI * HinhTru.radius * (HinhTru.height + HinhTru.radius);
+
+    document.getElementById("ketqua").innerHTML =
+      "Bán kính: " + HinhTru.radius + "<br>" +
+      "Chiều cao ban đầu: 15<br>" +
+      "Thể tích ban đầu: " + theTich.toFixed(2) + "<br><br>" +
+      "Chiều cao mới: " + HinhTru.height + "<br>" +
+      "Diện tích toàn phần: " + dienTichTP.toFixed(2);
+  </script>
+</body>
+</html>
